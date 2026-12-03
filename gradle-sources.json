@@ -1,0 +1,751 @@
+[
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.18.3/jackson-annotations-2.18.3.jar",
+    "sha512": "a872242613d5be7537db8ad5d0408aa8928d376e1670bebd473b75e0953370abe77b725e11600e67b8bfb7650739e8c0d69a142dbe843719c5178b00b5deef96",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.18.3",
+    "dest-filename": "jackson-annotations-2.18.3.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.18.3/jackson-annotations-2.18.3.module",
+    "sha512": "6a7bd17512fd39e6547a7658e56186b84eb4b5edcb47c503636e4ec4d4eb12bf8dcf1313058ecc8c72b5c7b78b32541a055fbf24426cc53fb7469c411c1054d2",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.18.3",
+    "dest-filename": "jackson-annotations-2.18.3.module"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.18.3/jackson-annotations-2.18.3.pom",
+    "sha512": "6f9ca7903b284c2b44d33353335d2c1b288ca8878f12ec9b1d74de532f9127fdf19c6810bdad844ffa53cbf696c924007a58cfb936cf86ee0cb157a115fa14ca",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-annotations/2.18.3",
+    "dest-filename": "jackson-annotations-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.18.3/jackson-core-2.18.3.jar",
+    "sha512": "f741ece5a41f1d27c04bdbe839092fec0fac1a7b139d9f5fc92141b4a396f622b7f668f4fa97e42da0d6d4237334e117841753e209adb49d1ac0a1a227cfacc1",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.18.3",
+    "dest-filename": "jackson-core-2.18.3.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.18.3/jackson-core-2.18.3.module",
+    "sha512": "b5f1835a0a6d2511a0ec6304b8c730782c2eec930cf346c5e5b54cddb7a22dcccbef990e28be317110b7ee1c56b57c678976b70639612923c18134ed830c8de7",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.18.3",
+    "dest-filename": "jackson-core-2.18.3.module"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-core/2.18.3/jackson-core-2.18.3.pom",
+    "sha512": "9845843ac0605381bb4d9f25b9b10338e8b19b25eca60137f0c3b0bc1f1a04c5fdf3e80ed9fa81005119738c4bb19f17ed93a20e880f8621e3b23d97b90a6ca5",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-core/2.18.3",
+    "dest-filename": "jackson-core-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.18.3/jackson-databind-2.18.3.jar",
+    "sha512": "2a52179837b9369bae4bf1f87c249401efb0525497a86d34aa1f02a797a47880b3ea618eb84659c6c885b02e825b2bf3de1e4703ae052bbf9decc6b7051d687a",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.18.3",
+    "dest-filename": "jackson-databind-2.18.3.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.18.3/jackson-databind-2.18.3.module",
+    "sha512": "5918395f9ab4ac841f9395350cb5b32d2545cd3e5e39efce8c633668f612f9a411996f5d1e2ef8365443eb96093258f6be86ded21b2b26f06f283219da08cfaa",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.18.3",
+    "dest-filename": "jackson-databind-2.18.3.module"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.18.3/jackson-databind-2.18.3.pom",
+    "sha512": "183b4c6693f3cb876fadc44c4bb92dccfe57a5ea9f8009a8379381c632d1068efbc8f795437402e4511657d8402ea1aa596004ad21b44d28765d82f0d77b9768",
+    "dest": "offline-repository/com/fasterxml/jackson/core/jackson-databind/2.18.3",
+    "dest-filename": "jackson-databind-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-avro/2.18.3/jackson-dataformat-avro-2.18.3.pom",
+    "sha512": "a9960c465cc32b074a7546ea775d51f269a9f811dec413d71bdcc7fbf9b8779ae5438cc65df006d9c5a207e98b5580c17f8cbb77ed49eb50ffdaf3789de5a72f",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-avro/2.18.3",
+    "dest-filename": "jackson-dataformat-avro-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-cbor/2.18.3/jackson-dataformat-cbor-2.18.3.pom",
+    "sha512": "49e18ad6337887f0a58da3b6945bd5a3f00a82f0702fca498fc752773004ba3f1d96f8612cab1c4bb071acdc8a988be62d2bd043f5d1fc3f33a66fcbdabf3ee1",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-cbor/2.18.3",
+    "dest-filename": "jackson-dataformat-cbor-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.18.3/jackson-dataformat-csv-2.18.3.pom",
+    "sha512": "e44fa960483d75992ca8b089b22659b27a0edbe7c370f63976b1c25386e6a30be8a6743464f465d595e0be6b5a23bbb022ca44af4c6a312906bd0cc8eb55c51c",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-csv/2.18.3",
+    "dest-filename": "jackson-dataformat-csv-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-ion/2.18.3/jackson-dataformat-ion-2.18.3.pom",
+    "sha512": "8097da2c3fbdb00e805d286f647e1ca6761e5614eff02a6e7d76bb89fde3850b12693324918d1df3cbc9a7cb8137bf6f4ed321695d3996b16461e470d32c6cec",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-ion/2.18.3",
+    "dest-filename": "jackson-dataformat-ion-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-properties/2.18.3/jackson-dataformat-properties-2.18.3.pom",
+    "sha512": "333efb655bd5322cd4203c25f1f39691f29b761be5c24f93f09c6bacabca1e87f23157ee6fefb99cb7b3e70eeee3bf331642b74258f9d8910fbb1e1d3152be1d",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-properties/2.18.3",
+    "dest-filename": "jackson-dataformat-properties-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-protobuf/2.18.3/jackson-dataformat-protobuf-2.18.3.pom",
+    "sha512": "be010c15fb6d95fd3178a12fdc6c79195e0314249672dc263b25c9b3219b47b23064c3631cbf1fc61d58f2fec7acb878359bc4879da02f31d91d79db443a2f60",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-protobuf/2.18.3",
+    "dest-filename": "jackson-dataformat-protobuf-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.18.3/jackson-dataformat-smile-2.18.3.pom",
+    "sha512": "7fc18fff5864161e782e6ba566b33238e4a4fea447cf5ff2bb6adcb0cc552a38a1163803fdc7ba53f8a13fb26f5caa1b6e6d4fc817fe9b34c9b6a859b29ebcf5",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-smile/2.18.3",
+    "dest-filename": "jackson-dataformat-smile-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.18.3/jackson-dataformat-toml-2.18.3.pom",
+    "sha512": "cb91523ebe9e9307ca716fc2c9d04458194f5a40ba56b807ba29b346824753cf7b3b1e03a580aa52ccdafcd0b51be475a8439b653a23fead68c8284b4c4d447f",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-toml/2.18.3",
+    "dest-filename": "jackson-dataformat-toml-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.18.3/jackson-dataformat-xml-2.18.3.pom",
+    "sha512": "65458c1b6508f296bd04284c8d36d6aea29777e14a3bed77a30d838b86ffdcc7610767e44a265ed964c44baebb129e27354376a7e3b416eb6ebb403765ccc574",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-xml/2.18.3",
+    "dest-filename": "jackson-dataformat-xml-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.18.3/jackson-dataformat-yaml-2.18.3.pom",
+    "sha512": "bb670e9d2713f7aced03c1ef2aa71f5cc4acb0979c4e5ee91eafd765d09ed52fcb379daa9c2a7570ca1e2395656bfd31edcb90a3b0732bebb986742856cae1bc",
+    "dest": "offline-repository/com/fasterxml/jackson/dataformat/jackson-dataformat-yaml/2.18.3",
+    "dest-filename": "jackson-dataformat-yaml-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-eclipse-collections/2.18.3/jackson-datatype-eclipse-collections-2.18.3.pom",
+    "sha512": "63ba1e54826f59ae3f8e92d9950d69b7571fa15b7227e73a780a247b11bdf07faed15170d6654cd7fedf44c2b96fbc998ac117815308a91a7cdf32de2d765027",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-eclipse-collections/2.18.3",
+    "dest-filename": "jackson-datatype-eclipse-collections-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.18.3/jackson-datatype-guava-2.18.3.pom",
+    "sha512": "49e21da7c71fc03f70f37a52dc8e6cc3aad22545ba7df3ae373bdbc724ebd5c4559d3f206d3ac8448a4d64e763b5e8604f98d8aa5ac76c5acf0e991e33b60c79",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.18.3",
+    "dest-filename": "jackson-datatype-guava-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.18.3/jackson-datatype-hibernate4-2.18.3.pom",
+    "sha512": "e7e00a56960d0c4d3d695a9065bd2381fc99a543f9c1ab061186be2f4aa6ec3cda14bdebc720ecca9161a373fa1813f968ceb1f53c70308fa7826f4591a938f3",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate4/2.18.3",
+    "dest-filename": "jackson-datatype-hibernate4-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5-jakarta/2.18.3/jackson-datatype-hibernate5-jakarta-2.18.3.pom",
+    "sha512": "e9b5daef84e13ef2bf6c479ed91d048391f993eeb5665735099f6de2cf7febf155eb292f557ccefa2859d4d329279c0b955654813be1d78e99d81c2dc4e079da",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5-jakarta/2.18.3",
+    "dest-filename": "jackson-datatype-hibernate5-jakarta-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5/2.18.3/jackson-datatype-hibernate5-2.18.3.pom",
+    "sha512": "a19f6323f48d6c7e27270810d110dc31519213d1334d5e4ed617e1a7bf9f5ac391853d905be0e116390544d5a734b5dfd773300da6ff09ab1c3bb5c493b2b63a",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate5/2.18.3",
+    "dest-filename": "jackson-datatype-hibernate5-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hibernate6/2.18.3/jackson-datatype-hibernate6-2.18.3.pom",
+    "sha512": "0491e33b93e2a2571611b25367bf1327f66145abc284edcf5b64f8682ef16958ff4d38679e9792484e65295ed23863fd961e2ce43e3f07852beec2246b4a8bf0",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hibernate6/2.18.3",
+    "dest-filename": "jackson-datatype-hibernate6-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-hppc/2.18.3/jackson-datatype-hppc-2.18.3.pom",
+    "sha512": "6aeae03f0e1b20f6c1f5e30fc0dc143c6b66471b808a68dfae58026872a90bb3a2b2d56cc81f1805a031f9a5213da8ede8cb9ad5045e27de2685e83b1beb3d6a",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-hppc/2.18.3",
+    "dest-filename": "jackson-datatype-hppc-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jakarta-jsonp/2.18.3/jackson-datatype-jakarta-jsonp-2.18.3.pom",
+    "sha512": "99c225f354f17c2ad9deee8452deacf1079157b6903099f5203056443d6483957251b46fd9b57b75a6cb2ab1523c7a9c1b69e2c9025f87972bdf8acee523131c",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jakarta-jsonp/2.18.3",
+    "dest-filename": "jackson-datatype-jakarta-jsonp-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jaxrs/2.18.3/jackson-datatype-jaxrs-2.18.3.pom",
+    "sha512": "d77c4b97050a74c861dbbd4a1852dbb7e881125e4e52288851cc94937da96d7e90fe6f985241dd5e653e7b628cde6095f30003dd4a6f10749c192131575876f5",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jaxrs/2.18.3",
+    "dest-filename": "jackson-datatype-jaxrs-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.3/jackson-datatype-jdk8-2.18.3.pom",
+    "sha512": "37979c47a5728b4d437e5282458c44b796589c3921b83b2fe87aa0fc58a329f7cffadd44ac8c0450812c742a6aaf196350604b54885e2524e4ac458703b33d11",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jdk8/2.18.3",
+    "dest-filename": "jackson-datatype-jdk8-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-joda-money/2.18.3/jackson-datatype-joda-money-2.18.3.pom",
+    "sha512": "8f0bc5cad4c35cf0d580401ede052182317bd9bd61c1cd3cadf17df963b87401f1bde02ebe97b7c01dcdc3a544699713ad557ec679a20ce25876ae7ffd955919",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-joda-money/2.18.3",
+    "dest-filename": "jackson-datatype-joda-money-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.18.3/jackson-datatype-joda-2.18.3.pom",
+    "sha512": "7307e0daf8ef143672b098b4d6841958aaa0e39c74e560bbc0c44dbe30a6f6b7e25610a64665916176f57f290e75b3645cdc63975585564e2cf2cd3d2e54814a",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-joda/2.18.3",
+    "dest-filename": "jackson-datatype-joda-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-json-org/2.18.3/jackson-datatype-json-org-2.18.3.pom",
+    "sha512": "93df5bc4a23e5431ebd51a74e30d9c224113113038ab8bc39ae508d20ec23016a20be5b4a6844be665b462e4383aec86f8b5f70cadf49ec32da02aa13978615a",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-json-org/2.18.3",
+    "dest-filename": "jackson-datatype-json-org-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.3/jackson-datatype-jsr310-2.18.3.pom",
+    "sha512": "5c6f174d772a3d4ff464ab720255d68fac929c8387c6da65c1494ec62f4cfd120b3b3cde8f2eaf909dcd703f56a31d53fcab0ff40db4e5c70b8182d493242a3b",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr310/2.18.3",
+    "dest-filename": "jackson-datatype-jsr310-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-jsr353/2.18.3/jackson-datatype-jsr353-2.18.3.pom",
+    "sha512": "41a9fc3b4402fd394e5f64d79eec42aaa4b4e38e602f697a3cec440d49d4b135628f6bce332512dcb17ae89e79b24e1103d8228aef96b091c09c580a79976846",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-jsr353/2.18.3",
+    "dest-filename": "jackson-datatype-jsr353-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-pcollections/2.18.3/jackson-datatype-pcollections-2.18.3.pom",
+    "sha512": "16098ca0ff6afe8341ddea0a528e3782ae1c8b372c0c94e3597d8d65acf541a34209ebbed4d4564e6a4dde5d61999fc9f43f24c63494c7d2c20647988b358854",
+    "dest": "offline-repository/com/fasterxml/jackson/datatype/jackson-datatype-pcollections/2.18.3",
+    "dest-filename": "jackson-datatype-pcollections-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-base/2.18.3/jackson-base-2.18.3.pom",
+    "sha512": "1607fe92398a3fa15a3dbeabd85048c06bbc591c3055a1710c2fb10855f7edc1b00002c8b8681e11412e452daa420c07bd2292d41a7ec58ccafa39876456cca3",
+    "dest": "offline-repository/com/fasterxml/jackson/jackson-base/2.18.3",
+    "dest-filename": "jackson-base-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-bom/2.18.3/jackson-bom-2.18.3.pom",
+    "sha512": "ae6be2659e8cfd93bffd546be6035128d13c5caf5d7e10661da478359a0209042facbb44e54178ba0fee18645dbf3943ad0f9959aaaa8eb8621096a074c93107",
+    "dest": "offline-repository/com/fasterxml/jackson/jackson-bom/2.18.3",
+    "dest-filename": "jackson-bom-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jackson-parent/2.18.1/jackson-parent-2.18.1.pom",
+    "sha512": "f8e24c8676736bb78c4a46a68e6042b78a86b99470790ccc549e2609063a4b725a37df51901d8c0d9da5c24c5cb4c27af1139a248e38e3bf7f88e428a9bd0d6d",
+    "dest": "offline-repository/com/fasterxml/jackson/jackson-parent/2.18.1",
+    "dest-filename": "jackson-parent-2.18.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-base/2.18.3/jackson-jakarta-rs-base-2.18.3.pom",
+    "sha512": "1fc84b32f84fe1ed90d7a438ed0510fbeb1b5cb5b1b3d5e0d2a55d92a1ca0c090016252463144d97c2046569aea742ed290c384c2e24338a442546e1254858ba",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-base/2.18.3",
+    "dest-filename": "jackson-jakarta-rs-base-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-cbor-provider/2.18.3/jackson-jakarta-rs-cbor-provider-2.18.3.pom",
+    "sha512": "da61394eccf9e428e3886c39aebe4eca01b6c1c50880eba76941667290741723091f8a221238bb6a2f0c88e05415a3435f13f7239fb72efe918dbf02506bdee1",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-cbor-provider/2.18.3",
+    "dest-filename": "jackson-jakarta-rs-cbor-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-json-provider/2.18.3/jackson-jakarta-rs-json-provider-2.18.3.pom",
+    "sha512": "3049853bb3ed30ccbda3bda7bda1ef6b07754bef18585084b92ad5f70cc5e13df2450851a383dcd3f2f0a0f789a55cf1b3851d44f93d7bda7d3e818fa238911b",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-json-provider/2.18.3",
+    "dest-filename": "jackson-jakarta-rs-json-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-smile-provider/2.18.3/jackson-jakarta-rs-smile-provider-2.18.3.pom",
+    "sha512": "693378e07d1f303e4b7ffadb12b7e010eb47c912e808384753f545dfc46cd1e8409313f48fccdd4bd1773223a8b8172cd7c4610c11ae2d8b05e0c9c7ee62bda7",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-smile-provider/2.18.3",
+    "dest-filename": "jackson-jakarta-rs-smile-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-xml-provider/2.18.3/jackson-jakarta-rs-xml-provider-2.18.3.pom",
+    "sha512": "02176e7199c3ddc7d9796186b7738265407866f90e00afc1645aa300c02c56df4207cfb9eee69e02e682fb497e8f758d824f97b2787f0f7998f834b4f502c16a",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-xml-provider/2.18.3",
+    "dest-filename": "jackson-jakarta-rs-xml-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-yaml-provider/2.18.3/jackson-jakarta-rs-yaml-provider-2.18.3.pom",
+    "sha512": "90de57280b3a1d2c95bfe1e6fd7abd77982c8af6aff3b094fa59d000d1d188e0287b44893e7afd6dd4097dc69a114e63520ab0311e9548e1f8943c70e516c20e",
+    "dest": "offline-repository/com/fasterxml/jackson/jakarta/rs/jackson-jakarta-rs-yaml-provider/2.18.3",
+    "dest-filename": "jackson-jakarta-rs-yaml-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-base/2.18.3/jackson-jaxrs-base-2.18.3.pom",
+    "sha512": "828d4402414154e6185e5bf56172c3e2d9bd42a3d17f29f6c83d887fd17596d824c43bb801b1247494e5185fde778b9b35fe8742162eb17b629afcfbea73f27a",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-base/2.18.3",
+    "dest-filename": "jackson-jaxrs-base-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-cbor-provider/2.18.3/jackson-jaxrs-cbor-provider-2.18.3.pom",
+    "sha512": "1f6ef556c4521e3139b8886ccccfe7f3f46464909e580c65274f31fb9b8eedd2871e0f5a2c3d6b6b4eaf1298cd1b8c66ba884ab465879cf595b6d4dab50add33",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-cbor-provider/2.18.3",
+    "dest-filename": "jackson-jaxrs-cbor-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-json-provider/2.18.3/jackson-jaxrs-json-provider-2.18.3.pom",
+    "sha512": "09170c047875a249abbd69c8eaf308ce085765ab1dcb743c5067e25c412f86bd760733d27f19c3c094f597d3a76e02b88b332fc492873be5f94b19c31f07aeca",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-json-provider/2.18.3",
+    "dest-filename": "jackson-jaxrs-json-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-smile-provider/2.18.3/jackson-jaxrs-smile-provider-2.18.3.pom",
+    "sha512": "05deb180212f09943379ba2cd4dda34fcf448ab82a360283ddfd38c8fbd7a82b4bdf3d39227b8af7a12fcd890e330c4dcb85451de75a3d9843a02cb2a698c9d3",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-smile-provider/2.18.3",
+    "dest-filename": "jackson-jaxrs-smile-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-xml-provider/2.18.3/jackson-jaxrs-xml-provider-2.18.3.pom",
+    "sha512": "f2b70d96ae7fc41642948cec1839b6aa73accaca85df6b6b0b87446841b473e14307eb884edec14fdd432d0028efaebd7f3fc30e6cd0ddaf2ca44725435d9c9f",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-xml-provider/2.18.3",
+    "dest-filename": "jackson-jaxrs-xml-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jaxrs/jackson-jaxrs-yaml-provider/2.18.3/jackson-jaxrs-yaml-provider-2.18.3.pom",
+    "sha512": "15020d83096633544b7e14e20f5674be5857c89f14ab27e06ae857600692530df389fed5da56a07931583227bbebb85395b00b86e6ca8b854ba5a1de7fd61b1d",
+    "dest": "offline-repository/com/fasterxml/jackson/jaxrs/jackson-jaxrs-yaml-provider/2.18.3",
+    "dest-filename": "jackson-jaxrs-yaml-provider-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jr/jackson-jr-all/2.18.3/jackson-jr-all-2.18.3.pom",
+    "sha512": "b4081481b4742a07b0be442f1fe2a35420c72e05fc9a2022b98cc522c41cf46d0f0e1872b2fd134e476ce3fb5622d2522c81e850488477b5fab1c6be6ced7212",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-all/2.18.3",
+    "dest-filename": "jackson-jr-all-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.18.3/jackson-jr-annotation-support-2.18.3.pom",
+    "sha512": "64615284014d7058e2f0d48309c72a1af22ae2c2239319f75c8fe1ddbfbb1fc33193a0b5eaa84bb892f2c7f29c9595c576adbd17b805ed8e2e9d602430de4f19",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-annotation-support/2.18.3",
+    "dest-filename": "jackson-jr-annotation-support-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jr/jackson-jr-extension-javatime/2.18.3/jackson-jr-extension-javatime-2.18.3.pom",
+    "sha512": "c03f64ff2a2156ef245b2c7ffa01df006ed4e454cc59dc1a75d024507fd438797a5ec10675ec93c381c8fa956bdc782bde8a81fd42eb771fb24a0cd79347ffc7",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-extension-javatime/2.18.3",
+    "dest-filename": "jackson-jr-extension-javatime-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jr/jackson-jr-objects/2.18.3/jackson-jr-objects-2.18.3.pom",
+    "sha512": "bbea8c5bc0b8b339045cd07fe1d71c51e9d5ca38f2d673105cf4fc115983a7f209687fe0c3b0bc535c6fd7bcb9a4172debf587b4047968416a431fd5aa6d8393",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-objects/2.18.3",
+    "dest-filename": "jackson-jr-objects-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.18.3/jackson-jr-retrofit2-2.18.3.pom",
+    "sha512": "86d007ee89f4dec29a2565de7c701683091136a96cdae6cc0ca917610b5b27b181d341973d3733b385328b9c9af4c9a3d5470f78dcf4e2f0426827d1abce00e7",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-retrofit2/2.18.3",
+    "dest-filename": "jackson-jr-retrofit2-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/jr/jackson-jr-stree/2.18.3/jackson-jr-stree-2.18.3.pom",
+    "sha512": "73374694c7148a768661713c3e67d85a4e2b9055ab6d904a17a7b443f913b849c7df501fef7cd91930b8ba1f7499127397546880d73d5570951844b1bae6901c",
+    "dest": "offline-repository/com/fasterxml/jackson/jr/jackson-jr-stree/2.18.3",
+    "dest-filename": "jackson-jr-stree-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-afterburner/2.18.3/jackson-module-afterburner-2.18.3.pom",
+    "sha512": "88be6788474f1c991de447041337420d66370b9ffcd2b0960e0933520b85a713500b38d5e5ef279753b2b22c9fa5a241f5e8a9e9982efdcadc9b14eea9baea64",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-afterburner/2.18.3",
+    "dest-filename": "jackson-module-afterburner-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-android-record/2.18.3/jackson-module-android-record-2.18.3.pom",
+    "sha512": "a161a9443f7f1a03b30647f283bfb37f0d5eb3450316814088ba000813b9192c3887be399b740eeb03012bd4e80d73f958e22f09c88bdf7309aa52a8c478190e",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-android-record/2.18.3",
+    "dest-filename": "jackson-module-android-record-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-blackbird/2.18.3/jackson-module-blackbird-2.18.3.pom",
+    "sha512": "776eeb69790c52888a9b6f943a9ce9d2168415fd264e2d48b7680762c8566e02c3f80da4c50bcc4d95b5fdbb07e0441b7e75dffb03dadd4c71c3a8af273fabea",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-blackbird/2.18.3",
+    "dest-filename": "jackson-module-blackbird-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-guice/2.18.3/jackson-module-guice-2.18.3.pom",
+    "sha512": "9a72b958014b6cf42163bc0055a71856bfcb065de78d28f26765031365355276c1aefef5426228c93372eb6fa9dd059a4251aec6849ccb72c929dbb422da320f",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-guice/2.18.3",
+    "dest-filename": "jackson-module-guice-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-guice7/2.18.3/jackson-module-guice7-2.18.3.pom",
+    "sha512": "57b9c17d6a3f5dc444d1eafd0248c95a7ec86fd04414ea573b595417a2fb43e2e0cd6955aa8ac397d520cf8e025a0847605d7d7f26a5e104c28c73855a23bc6d",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-guice7/2.18.3",
+    "dest-filename": "jackson-module-guice7-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jakarta-xmlbind-annotations/2.18.3/jackson-module-jakarta-xmlbind-annotations-2.18.3.pom",
+    "sha512": "c670c7334832a03b49feae3d5badb534c5b539f3d5b6753c18c99c02fc8fb83ea52f8eb4dd2af028724ae1e819c7a1107d0a752589effe57117e5ba52ce993d0",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jakarta-xmlbind-annotations/2.18.3",
+    "dest-filename": "jackson-module-jakarta-xmlbind-annotations-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.18.3/jackson-module-jaxb-annotations-2.18.3.pom",
+    "sha512": "9557af9918c741ba9406be89e5d08fa6249f4b1fc60c0733a0d9e7e64fbbb23e108e38ed778846bca4d5ee980bf8bea4d266d19cb446c5da1d41787878e4d02a",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jaxb-annotations/2.18.3",
+    "dest-filename": "jackson-module-jaxb-annotations-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema-jakarta/2.18.3/jackson-module-jsonSchema-jakarta-2.18.3.pom",
+    "sha512": "9aaa8be3a223bedcbd16bdd4076ebcdf3267c5a31fbb7a0303c2abccadf6d031e6c6fc4ea619c8faec400b1bd90daeb52c2a7fbaf6428825a59ed47078ef999b",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jsonSchema-jakarta/2.18.3",
+    "dest-filename": "jackson-module-jsonSchema-jakarta-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.18.3/jackson-module-jsonSchema-2.18.3.pom",
+    "sha512": "fced7a2e3a278fb6a0bd756aae9529c091c4b24fb33feee843e8e04718e9162f7bbd4726da36e9c4a41007608b74605ae940864441db2c7881dffd7db7b8dc3d",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-jsonSchema/2.18.3",
+    "dest-filename": "jackson-module-jsonSchema-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.3/jackson-module-kotlin-2.18.3.pom",
+    "sha512": "43e9d1b69d7a6c82281a1483ae5a3f3026854b3c6f1627962ad812569467437b585718978e148e77a9196ba67e052dab5f62438081b4f1f0cc7324184ef77be8",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-kotlin/2.18.3",
+    "dest-filename": "jackson-module-kotlin-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-mrbean/2.18.3/jackson-module-mrbean-2.18.3.pom",
+    "sha512": "732d61cffc00dce5e92ec04d067e77ed2557d8b38a871afec6df0867b7a4b5795896ce30d107c1965395c59b110745e593bd306c739fe37124c369ebba1329dd",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-mrbean/2.18.3",
+    "dest-filename": "jackson-module-mrbean-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-no-ctor-deser/2.18.3/jackson-module-no-ctor-deser-2.18.3.pom",
+    "sha512": "ca53a3242dd4e7732f449bfdea11ddfe9f7994f2459660a0733ec638ed38c7143cd91029da366f147ba4b488e7b7aff7a87f30f303232b1b639bbe330b0a00e4",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-no-ctor-deser/2.18.3",
+    "dest-filename": "jackson-module-no-ctor-deser-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-osgi/2.18.3/jackson-module-osgi-2.18.3.pom",
+    "sha512": "8089b23bb44ed794cc8242fdc22a9075a668b8ba2f4a217b3a09e0e19501d2e301a250ebbc5d49ca632e83e40deb25a28b07a2657be192aef098b1af5d35779b",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-osgi/2.18.3",
+    "dest-filename": "jackson-module-osgi-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-parameter-names/2.18.3/jackson-module-parameter-names-2.18.3.pom",
+    "sha512": "fef1ba7347435303aa16568003621744a52ee15c99758004db68d04ca9245db5996deeff0b4b7bd0f9e492fd6bab46e1c7ef8a92141f2935ae3de32a411e0b0f",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-parameter-names/2.18.3",
+    "dest-filename": "jackson-module-parameter-names-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-paranamer/2.18.3/jackson-module-paranamer-2.18.3.pom",
+    "sha512": "20a4601b4455b07e686c9844457400e6d044f4cb440464852564979373a7136b991f0fa9be30970adf53107cabbdcf33204a57648179fa55d32c15d58fdcf07e",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-paranamer/2.18.3",
+    "dest-filename": "jackson-module-paranamer-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-scala_2.11/2.18.3/jackson-module-scala_2.11-2.18.3.pom",
+    "sha512": "f5e2985b32975854f48d109e74b6def0e82aaabad8963553bd550c3804b3c38472e9017e84cc91e431482132934c4780ebae2ad700521d318071849e496c195c",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.11/2.18.3",
+    "dest-filename": "jackson-module-scala_2.11-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-scala_2.12/2.18.3/jackson-module-scala_2.12-2.18.3.pom",
+    "sha512": "4b7fb7d5ecfdc29f0bf94593d30ed0c6746ad5103373765c134dd4b8e197a90c1ce0caa7e5b4ebebaf444a8d9e95a20359b5df12eda348f4415f19792f0d88c4",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.12/2.18.3",
+    "dest-filename": "jackson-module-scala_2.12-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-scala_2.13/2.18.3/jackson-module-scala_2.13-2.18.3.pom",
+    "sha512": "5cb7121e19210ae4a8daba0263be77f364a8e958142396cc4af397a15169577facc7205822d31f3b6344213b76dd67e9b2f406b221a05c678d56e56ec49d27a7",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_2.13/2.18.3",
+    "dest-filename": "jackson-module-scala_2.13-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/jackson/module/jackson-module-scala_3/2.18.3/jackson-module-scala_3-2.18.3.pom",
+    "sha512": "1b27bc64e032b23d491295cdbe5d39ac5c628cc4f387c5263cb0aeaaa64d8e625de75c549281acf6dd5066382569d14e380dd72fc1e6d0561b75a8d8d82738d3",
+    "dest": "offline-repository/com/fasterxml/jackson/module/jackson-module-scala_3/2.18.3",
+    "dest-filename": "jackson-module-scala_3-2.18.3.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/fasterxml/oss-parent/61/oss-parent-61.pom",
+    "sha512": "24731b163cd4c1a3758c0dd8d743937fa1b36d37a58ca60d5487fc48d3e46e4c33b8e1374ee2952be972ff1c9a2fc8c551edf207f2d7fb312dafc33901316271",
+    "dest": "offline-repository/com/fasterxml/oss-parent/61",
+    "dest-filename": "oss-parent-61.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/formdev/flatlaf/3.7.1/flatlaf-3.7.1.jar",
+    "sha512": "071255f81458c76fcb5c213c1c523a607d3d96ca6eed0a774ea0097e5a25849c705a9063e3a91417846c003ddfaf8e12609221d0190baaa1cbc114bd4fd39561",
+    "dest": "offline-repository/com/formdev/flatlaf/3.7.1",
+    "dest-filename": "flatlaf-3.7.1.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/formdev/flatlaf/3.7.1/flatlaf-3.7.1.module",
+    "sha512": "098c44ecacff79a88423c2a6b67fbff106f0f816ff9c8c460d1ea449248ce0dd3f977eaa11a17bf11bd0c57d38988f0071063377068dc0c14fc7fa4f763e3a7f",
+    "dest": "offline-repository/com/formdev/flatlaf/3.7.1",
+    "dest-filename": "flatlaf-3.7.1.module"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/com/formdev/flatlaf/3.7.1/flatlaf-3.7.1.pom",
+    "sha512": "9544cea68c923910bceba9c572757b7f65de75ec1322dcaaf59ddb9f2abae9ad9979c6920b2f26d75741b71bdc4cfc101974bda215c19c8c878e3c1a8b4bd71a",
+    "dest": "offline-repository/com/formdev/flatlaf/3.7.1",
+    "dest-filename": "flatlaf-3.7.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/thoughtworks/xstream/xstream-parent/1.4.21/xstream-parent-1.4.21.pom",
+    "sha512": "b0d028d47b871d050a292689b831f1d792b4b73482d73ce6defe2f7b0f122c7bde27b958000688cfb4aaf8c6c37ab709e10aa7bb1c87e7873b0e1c6a87cf0024",
+    "dest": "offline-repository/com/thoughtworks/xstream/xstream-parent/1.4.21",
+    "dest-filename": "xstream-parent-1.4.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/thoughtworks/xstream/xstream/1.4.21/xstream-1.4.21.jar",
+    "sha512": "dbaf02229503c9c69198c7f90f361a20d68c6f1a5c6238d298c13bf8c5090b1eba99307c668481a4c7901fe23a7175f6a5218ccf40c45422bc46894f29cc87c5",
+    "dest": "offline-repository/com/thoughtworks/xstream/xstream/1.4.21",
+    "dest-filename": "xstream-1.4.21.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/com/thoughtworks/xstream/xstream/1.4.21/xstream-1.4.21.pom",
+    "sha512": "ace1256f5326731722e0a922cdd8941bfd2738a53d61d03740b6c4b327475ee4c80edb10d764c7c9ef0f1fd97412957ce132deb31dc0855bf95cab3f055dbbf9",
+    "dest": "offline-repository/com/thoughtworks/xstream/xstream/1.4.21",
+    "dest-filename": "xstream-1.4.21.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.jar",
+    "sha512": "d98a7a1cfcc08aa9cce4f7778e3f37ecb99da7b1da01944e5fa8faf06fbf9f969f2efb0b416832f419d53085250f711c071f1dac9fa0968483c37034198367fb",
+    "dest": "offline-repository/commons-codec/commons-codec/1.19.0",
+    "dest-filename": "commons-codec-1.19.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/commons-codec/commons-codec/1.19.0/commons-codec-1.19.0.pom",
+    "sha512": "876e711b79565c3878ea4f0799f5209b53daa08f370e8aac286cced03ef494e2c24c89eb425d68850b5d920c98fe6f813e80c318ee4900dcc9b3271b2860f307",
+    "dest": "offline-repository/commons-codec/commons-codec/1.19.0",
+    "dest-filename": "commons-codec-1.19.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.20.0/commons-io-2.20.0.jar",
+    "sha512": "fea08e150473673b0608eaee3ae1cb4e73834039db80d3b758710d6baf3a5840a0878a4eb64739ae9bb21ccc7148c8520fe873616a3f6d5cdb4305deabdd015c",
+    "dest": "offline-repository/commons-io/commons-io/2.20.0",
+    "dest-filename": "commons-io-2.20.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/commons-io/commons-io/2.20.0/commons-io-2.20.0.pom",
+    "sha512": "db6bfb4d59e6d05d89ec5cca7ceb89c7493398c8b047046066a19db01cd9b4b32873bcce1be531fea85be4be651b836ad2cb698072b5705fd3491c0743884758",
+    "dest": "offline-repository/commons-io/commons-io/2.20.0",
+    "dest-filename": "commons-io-2.20.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/edu/sc/seis/launch4j/edu.sc.seis.launch4j.gradle.plugin/4.0.0/edu.sc.seis.launch4j.gradle.plugin-4.0.0.pom",
+    "sha512": "8d3bc12b39836b09b8648f6771467dae9beadf3571b23b8b1524dbbb16b8a3b882f8dec149a728221dda477d295bb4a873b9f92b3b75fae558bb362fce90b54d",
+    "dest": "offline-repository/edu/sc/seis/launch4j/edu.sc.seis.launch4j.gradle.plugin/4.0.0",
+    "dest-filename": "edu.sc.seis.launch4j.gradle.plugin-4.0.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/edu/sc/seis/launch4j/launch4j/4.0.0/launch4j-4.0.0.jar",
+    "sha512": "0902db7fdae77ca8791e337ebe43d855b909fe25e04bcaae280b3b20cbd5afe5a733d9b8e534659d481a66ed09cf7dfc086e63eb41b6da4f28d3fbe89a6c3079",
+    "dest": "offline-repository/edu/sc/seis/launch4j/launch4j/4.0.0",
+    "dest-filename": "launch4j-4.0.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/edu/sc/seis/launch4j/launch4j/4.0.0/launch4j-4.0.0.module",
+    "sha512": "5dc69200ee18d452d6767f40e0283f97f17dc4c633f125761e7eb73967777e5d2942593048894d61f14ca052b9ace06c478046e834784b1d345a1055dcefab10",
+    "dest": "offline-repository/edu/sc/seis/launch4j/launch4j/4.0.0",
+    "dest-filename": "launch4j-4.0.0.module"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/edu/sc/seis/launch4j/launch4j/4.0.0/launch4j-4.0.0.pom",
+    "sha512": "51df42d31a3086ab72cfd3a51df58e9b07dea22cfe35be952ca1d62c14d797bd3db550485bdf0d8fe33685b8fabaaf3834b6740d4c2c5076436b9d127797eff0",
+    "dest": "offline-repository/edu/sc/seis/launch4j/launch4j/4.0.0",
+    "dest-filename": "launch4j-4.0.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.jar",
+    "sha512": "c6578e6d5356b9ff6f80ce2fada028387f78b57099e85eba49b4e80f057fd124c338df2193190072e65b71d4f10d749e3890fae11738e5d7350bf44125fb7d7e",
+    "dest": "offline-repository/io/github/x-stream/mxparser/1.2.2",
+    "dest-filename": "mxparser-1.2.2.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/io/github/x-stream/mxparser/1.2.2/mxparser-1.2.2.pom",
+    "sha512": "1d597148b598f52d24ef69b0ee95492845fd7801602c2b60d71a65dfb322c66b47f79b53844d00746e4939f4b544a9769a22eda87533c926e9558d2bd80edfaa",
+    "dest": "offline-repository/io/github/x-stream/mxparser/1.2.2",
+    "dest-filename": "mxparser-1.2.2.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy-agent/1.14.13/byte-buddy-agent-1.14.13.pom",
+    "sha512": "e97314f002e59a160b12f20dfcaf2d08b20b20b823ca381b6bf5c388ccc87a1de0607ef625ee44871e01038ef7cbfc20776485e39a219565845c18096d33eee3",
+    "dest": "offline-repository/net/bytebuddy/byte-buddy-agent/1.14.13",
+    "dest-filename": "byte-buddy-agent-1.14.13.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/net/bytebuddy/byte-buddy/1.14.13/byte-buddy-1.14.13.pom",
+    "sha512": "4010b96f40fe4b8caec63b9011caeb90bb9853e28f3dbe10591cbe2deb003de43fb003802180e2646bb0f1c25ff8db8f3cfba8936cc3a3afd4bc7163c1b830fd",
+    "dest": "offline-repository/net/bytebuddy/byte-buddy/1.14.13",
+    "dest-filename": "byte-buddy-1.14.13.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/net/sf/launch4j/launch4j/3.50/launch4j-3.50-core.jar",
+    "sha512": "cbac90f07a0b560789b3d11a4c8a901444d10a924ce5e30c77ee5a5b327e435b9c1b70ba5f229cf81ba515cf0b37e2d5a53d587a7b8403bf3fe9f4d5460208ab",
+    "dest": "offline-repository/net/sf/launch4j/launch4j/3.50",
+    "dest-filename": "launch4j-3.50-core.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/net/sf/launch4j/launch4j/3.50/launch4j-3.50.pom",
+    "sha512": "a3ac24d93c57b1c49b98910c1e055ed3452a8a52375c6a2dc750cb17edda3c4bbee73c2d8527ca730905835ba44912455e417f2503805f01244b76a448cd4d55",
+    "dest": "offline-repository/net/sf/launch4j/launch4j/3.50",
+    "dest-filename": "launch4j-3.50.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/apache/35/apache-35.pom",
+    "sha512": "d599ebf085e96ab2c0fa925fec99fc046f1763743a0445e5a4bf255d8259d44aec7bd175881accf1c6562e13efc26b13a54de01c49b46032464366d41869d7e8",
+    "dest": "offline-repository/org/apache/apache/35",
+    "dest-filename": "apache-35.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.jar",
+    "sha512": "f1f140f4f40ab3cf3265919db9dbb95a631a29aa784e305f291de4e68876bb711d9217d62d7937cddddd393982decdf71a608b4b3ab7f4e6375cf28af2893d7f",
+    "dest": "offline-repository/org/apache/commons/commons-compress/1.28.0",
+    "dest-filename": "commons-compress-1.28.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-compress/1.28.0/commons-compress-1.28.0.pom",
+    "sha512": "8e146052d06e3018b7336a52fbbe979b73e2cd1d318fe9fdb37e22f5ee39e65992351ce5278dc4da34a59256f797882d16b6dee34684742a8a5bfb4f0998d82f",
+    "dest": "offline-repository/org/apache/commons/commons-compress/1.28.0",
+    "dest-filename": "commons-compress-1.28.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.jar",
+    "sha512": "c2c9d497fc1be411050f4011b2407764b78aa098eb42925af8a197eabdbc25b507f09fb898805e9bed4815f35236a508ee5b096e36f363df4d407232d50fc832",
+    "dest": "offline-repository/org/apache/commons/commons-lang3/3.18.0",
+    "dest-filename": "commons-lang3-3.18.0.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-lang3/3.18.0/commons-lang3-3.18.0.pom",
+    "sha512": "8ea9b9e8605b841f95e856918cd21913e9955e42f5c4c487ba9580252a15163ed910a0aed39720394f2a80813015af99849aa2768254531c1cf75fab22036b00",
+    "dest": "offline-repository/org/apache/commons/commons-lang3/3.18.0",
+    "dest-filename": "commons-lang3-3.18.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/apache/commons/commons-parent/85/commons-parent-85.pom",
+    "sha512": "f32482d030a5dbad958d91f7137f9a4cd416a1f60b4701000574222f71e3403363f7863b6c32e19e1d1fc4f752128a6b745888172c188471bc096dc81cd7a337",
+    "dest": "offline-repository/org/apache/commons/commons-parent/85",
+    "dest-filename": "commons-parent-85.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.10.2/junit-bom-5.10.2.pom",
+    "sha512": "5b36199c9a331c4d05ed78b8fe1f28c5d21e0d7a05bdca1d45f532a89eb7d67fd425da93e9405203a483354abc63718858f80c828e0c090316f70fd833ef904c",
+    "dest": "offline-repository/org/junit/junit-bom/5.10.2",
+    "dest-filename": "junit-bom-5.10.2.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/junit/junit-bom/5.13.1/junit-bom-5.13.1.pom",
+    "sha512": "e1c4acc68f7114cd501754d07e51a9345bc1106623ea9e38cd6d40b1886cea7f8f6fa227da9d71da608b6691ef1f9d75d11253567350fbb4a949770a1cb7023e",
+    "dest": "offline-repository/org/junit/junit-bom/5.13.1",
+    "dest-filename": "junit-bom-5.13.1.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://repo.maven.apache.org/maven2/org/mockito/mockito-bom/4.11.0/mockito-bom-4.11.0.pom",
+    "sha512": "6bdf2809a5a479f73975ddb87cb102db88dac702904b89e8dcd9b9057dbbce67abb85d9cfbefda79c152d928346122eced122d2af17617772abeae0c383cc16a",
+    "dest": "offline-repository/org/mockito/mockito-bom/4.11.0",
+    "dest-filename": "mockito-bom-4.11.0.pom"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.jar",
+    "sha512": "54d1090623497e81270b2af633268656e8855e1edce2217886431039516a391ba9f8d8db3c21a0b5e51c7f7cb672d63ebe77be75708b760b06f399486960f261",
+    "dest": "offline-repository/xmlpull/xmlpull/1.1.3.1",
+    "dest-filename": "xmlpull-1.1.3.1.jar"
+  },
+  {
+    "type": "file",
+    "url": "https://plugins.gradle.org/m2/xmlpull/xmlpull/1.1.3.1/xmlpull-1.1.3.1.pom",
+    "sha512": "88bc2e6da97259215867f3593a99c6df31a6fc7de6dec2a4931f98cd7becdca0e96979eb26a9958005682555b86cc0415357e17ae962a98f59a1c6eac7ab387b",
+    "dest": "offline-repository/xmlpull/xmlpull/1.1.3.1",
+    "dest-filename": "xmlpull-1.1.3.1.pom"
+  }
+]
