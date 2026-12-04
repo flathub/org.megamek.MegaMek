@@ -2,48 +2,45 @@ app-id: org.megamek.MegaMek
 runtime: org.freedesktop.Platform
 runtime-version: '26.08'
 sdk: org.freedesktop.Sdk
-command: megamek
+command: mm-launcher
 sdk-extensions:
-  - org.freedesktop.Sdk.Extension.openjdk17
+  - org.freedesktop.Sdk.Extension.openjdk21
 finish-args:
-  - --socket=x11
-  - --share=ipc
-  - --device=dri
   - --share=network
+  - --share=ipc
+  - --socket=x11
+  - --device=dri
   - --socket=pulseaudio
+  - --filesystem=home
 
 modules:
   - name: openjdk
     buildsystem: simple
     build-commands:
-      - /usr/lib/sdk/openjdk17/install.sh
+      - /usr/lib/sdk/openjdk21/install.sh
 
-  - name: megamek
+  - name: mm-launcher
     buildsystem: simple
+    build-options:
+      env:
+        PATH: /app/bin:/usr/bin:/usr/lib/sdk/openjdk21/bin
+        JAVA_HOME: /usr/lib/sdk/openjdk21/jvm/openjdk-21
     build-commands:
-      - install -D MegaMek.jar ${FLATPAK_DEST}/share/megamek/MegaMek.jar
-      - cp -r data ${FLATPAK_DEST}/share/megamek/
-      - cp -r docs ${FLATPAK_DEST}/share/megamek/
-      - cp -r lib ${FLATPAK_DEST}/share/megamek/
-      - cp -r logs ${FLATPAK_DEST}/share/megamek/
-      - cp -r mmconf ${FLATPAK_DEST}/share/megamek/
-      - install -Dm755 megamek.sh ${FLATPAK_DEST}/bin/megamek
-      - install -Dm644 ${FLATPAK_DEST}/share/megamek/data/images/misc/megamek-icon-256x256.png ${FLATPAK_DEST}/share/icons/hicolor/256x256/apps/${FLATPAK_ID}.png
-      - install -Dm644 ${FLATPAK_DEST}/share/megamek/data/images/misc/megamek-icon-48x48.png ${FLATPAK_DEST}/share/icons/hicolor/48x48/apps/${FLATPAK_ID}.png
-      - install -Dm644 ${FLATPAK_DEST}/share/megamek/data/images/misc/megamek-icon-256x256.png ${FLATPAK_DEST}/share/icons/hicolor/32x32/apps/${FLATPAK_ID}.png
-      - install -Dm644 ${FLATPAK_DEST}/share/megamek/data/images/misc/megamek-icon-16x16.png ${FLATPAK_DEST}/share/icons/hicolor/16x16/apps/${FLATPAK_ID}.png
-      - install -Dm644 ${FLATPAK_ID}.desktop -t ${FLATPAK_DEST}/share/applications/
-      - install -Dm644 ${FLATPAK_ID}.metainfo.xml -t ${FLATPAK_DEST}/share/metainfo/
+      - gradle/bin/gradle --offline -I flathub/offline.init.gradle.kts stageFlathub
+      - cp -a build/packaging/flathub/app/. /app
     sources:
+      - type: git
+        url: https://github.com/MegaMek/mm-launcher.git
+        tag: v0.14.44
+        commit: 9bf8d377553c3690f78bd2ce9bb54a84f81380bf
+        x-checker-data:
+          type: json
+          url: https://api.github.com/repos/MegaMek/mm-launcher/releases/latest
+          tag-query: .tag_name
+          version-query: $tag|sub("^v"; "")
+          timestamp-query: .published_at
+      - gradle-sources.json
       - type: archive
-        url: https://github.com/MegaMek/megamek/releases/download/v0.50.11/MegaMek-0.50.11.tar.gz
-        sha256: 7ece94293b2ecf4c4780d281052d1b9859f2b0ec4fd44664d6c579935fbd2d19
-      - type: file
-        path: org.megamek.MegaMek.desktop
-      - type: file
-        path: org.megamek.MegaMek.metainfo.xml
-      - type: script
-        dest-filename: megamek.sh
-        commands:
-          - cd /app/share/megamek/
-          - exec /app/jre/bin/java -jar MegaMek.jar
+        url: https://services.gradle.org/distributions/gradle-8.9-bin.zip
+        sha256: d725d707bfabd4dfdc958c624003b3c80accc03f7037b5122c4b1d0ef15cecab
+        dest: gradle
