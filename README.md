@@ -24,4 +24,4 @@ flatpak run org.flatpak.Builder build-dir --user --ccache --force-clean --instal
 
 ### Note for maintainers
 
-Please use the milestone version to comply with Flathub's stable build policy.
+Please use the Core version to comply with Flathub's stable build policy.
